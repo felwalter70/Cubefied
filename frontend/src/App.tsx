@@ -1,5 +1,5 @@
-import { MainMenu } from "./pages/MainMenu/MainMenu";
-import { AppLayout } from "./shared/layouts/AppLayout";
+import { MainMenu } from './pages/MainMenu/MainMenu';
+import { AppLayout } from './shared/layouts/AppLayout';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router';
 
 export function App() {
@@ -13,5 +13,5 @@ export function App() {
                 </Routes>
             </AppLayout>
         </BrowserRouter>
-    )
+    );
 }
