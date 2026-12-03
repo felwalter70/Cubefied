@@ -1,0 +1,50 @@
+# ==========================
+# Environment files
+# ==========================
+
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Temporary files
+# ==========================
+
+*.tmp
+*.log
+
+# ==========================
+# Operating System files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# IDEs
+# ==========================
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Eclipse / Spring Tool Suite
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
